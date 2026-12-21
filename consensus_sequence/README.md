@@ -10,4 +10,4 @@ Departures from the template:
 
 - `host_age_bin` groups every age above 89 as `90+`, where the template offers `90 - 99` and `100+`. Ages that high are rare enough that a finer bin, read with a record's collection date and region, can point to one person. Don't add the template's finer bins.
 - `geo_loc_country` accepts only Canada, since the iMicroSeq Data Portal holds only Canadian data.
-- Values the template has since dropped or corrected stay, because records already submitted may use them: `Wash` in `collection_method`, `Nunuvut` in `sample_collected_by`, and `nsp1` to `nsp10` with a trailing space in `gene_name`.
+- `collection_method` keeps `Wash`, which the template has since dropped, because published records use it.
